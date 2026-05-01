@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "name": "Poodle Claude",
+  "author": "luire",
+  "version": "1.0.0",
+  "description": "A fluffy apricot toy poodle in a purple harness — modeled after my dog",
+
+  "viewBox": { "x": -15, "y": -25, "width": 45, "height": 45 },
+
+  "layout": {
+    "contentBox": { "x": -4, "y": -3, "width": 23, "height": 20 },
+    "centerX": 7.5,
+    "baselineY": 17,
+    "visibleHeightRatio": 0.58,
+    "baselineBottomRatio": 0.05
+  },
+
+  "eyeTracking": {
+    "enabled": true,
+    "states": ["idle"],
+    "eyeRatioX": 0.5,
+    "eyeRatioY": 0.5,
+    "maxOffset": 2,
+    "bodyScale": 0.33,
+    "shadowStretch": 0.15,
+    "shadowShift": 0.3,
+    "ids": {
+      "eyes": "eyes-js",
+      "body": "body-js",
+      "shadow": "shadow-js"
+    },
+    "shadowOrigin": "7.5px 15px"
+  },
+
+  "states": {
+    "idle":         ["idle.svg"],
+    "thinking":     ["thinking.svg"],
+    "working":      ["working.svg"],
+    "sleeping":     ["sleeping.svg"],
+    "attention":    ["happy.svg"],
+    "error":        { "fallbackTo": "attention" },
+    "notification": { "fallbackTo": "attention" },
+    "carrying":     { "fallbackTo": "working" },
+    "sweeping":     { "fallbackTo": "working" }
+  },
+
+  "sleepSequence": { "mode": "direct" },
+
+  "timings": {
+    "minDisplay": {
+      "attention": 4000,
+      "thinking": 1000,
+      "working": 1000
+    },
+    "autoReturn": {
+      "attention": 4000
+    },
+    "mouseIdleTimeout": 20000,
+    "mouseSleepTimeout": 60000
+  },
+
+  "hitBoxes": {
+    "default":  { "x": -1, "y": 5, "w": 17, "h": 12 },
+    "sleeping": { "x": -2, "y": 9, "w": 19, "h": 7 }
+  },
+  "sleepingHitboxFiles": ["sleeping.svg"],
+
+  "miniMode": { "supported": false },
+
+  "objectScale": {
+    "widthRatio": 1.9,
+    "heightRatio": 1.3,
+    "offsetX": -0.45,
+    "offsetY": -0.25
+  }
+}
